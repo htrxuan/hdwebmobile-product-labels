@@ -1,0 +1,43 @@
+/* HDWebmobile Product Labels */
+.wc-block-components-product-image,
+.woocommerce-product-gallery__image,
+.woocommerce ul.products li.product,
+.woocommerce-page ul.products li.product,
+.woocommerce div.product { position: relative; }
+
+.hdplb-labels { position: absolute; inset: 0; pointer-events: none; z-index: 9; }
+/* Keep clear of WooCommerce's zoom (magnifier) button in the gallery's top-right corner. */
+.hdplb-gallery .hdplb-top-right { top: 3.2em; }
+
+.hdplb-pos { position: absolute; display: flex; flex-direction: column; gap: 6px; max-width: 70%; }
+.hdplb-top-left { top: 8px; left: 8px; align-items: flex-start; }
+.hdplb-top-right { top: 8px; right: 8px; align-items: flex-end; }
+.hdplb-bottom-left { bottom: 8px; left: 8px; align-items: flex-start; }
+.hdplb-bottom-right { bottom: 8px; right: 8px; align-items: flex-end; }
+
+.hdplb-label {
+	display: inline-block;
+	padding: 0.3em 0.7em;
+	font-size: 0.8rem;
+	font-weight: 700;
+	line-height: 1.2;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	white-space: nowrap;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+.hdplb-shape-rounded { border-radius: 4px; }
+.hdplb-shape-pill { border-radius: 999px; }
+.hdplb-shape-square { border-radius: 0; }
+.hdplb-shape-circle {
+	border-radius: 50%;
+	width: 3.6em;
+	height: 3.6em;
+	padding: 0;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	white-space: normal;
+	text-align: center;
+	font-size: 0.72rem;
+}
