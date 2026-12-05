@@ -1,8 +1,8 @@
 === HDWebmobile Product Labels ===
 Contributors: htrxuan
 Donate link: https://paypal.me/htrxuan/20
-Tags: product labels, product badges, sale badge, new badge, woocommerce badges
-Requires at least: 6.9
+Tags: product labels, product badges, sale badge, new badge, bestseller badge
+Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.0
@@ -10,7 +10,7 @@ Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Add sale, new, bestseller, featured and custom labels to product images, shown automatically by simple rules.
+Add sale, new, bestseller, featured and custom labels to product images, shown automatically by simple rules on shop, category and product pages.
 
 == Description ==
 
@@ -34,12 +34,13 @@ HDWebmobile Product Labels puts small labels on your product images, such as "-2
 
 Works with block themes (labels sit inside WooCommerce's product image blocks) and with classic themes.
 
-= Security by design =
+= Technical & Security Highlights =
 * Only users who can manage WooCommerce can change labels, and every change is protected by a nonce.
 * Label text is plain text, colours must be valid hex colours, and shapes, positions and types come from fixed lists, so nothing entered can add scripts or markup to your storefront.
 * Every category, tag and product you choose is checked to exist.
+* **HPOS compatible.** Declared compatible with WooCommerce High-Performance Order Storage. Order data, where used, goes through the WooCommerce order API.
 
-= Limitations (please read before installing) =
+= Scope & Limitations =
 * Labels are shown on product images; they are not added to cart, checkout or emails.
 * On the product page the labels sit on the main image.
 * Up to 50 labels.
